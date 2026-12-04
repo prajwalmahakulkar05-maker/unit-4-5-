@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+class Shape {
+public:
+    virtual void area() { cout << "Generic shape area" << endl; }
+    virtual ~Shape() {}
+};
+class Circle : public Shape {
+    double r;
+public:
+    Circle(double radius) : r(radius) {}
+    void area() override { cout << "Circle area: " << 3.14159 * r * r << endl; }
+};
+int main() {
+    Shape* s = new Circle(5.0);
+    s->area();
+    delete s;
+    return 0;
+}

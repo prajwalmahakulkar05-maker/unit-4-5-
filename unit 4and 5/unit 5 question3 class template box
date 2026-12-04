@@ -1,0 +1,23 @@
+#include <iostream>
+#include <string>
+using namespace std;
+template <typename T>
+class Box {
+    T item;
+public:
+    Box(T val) : item(val) {}
+
+    void display() {
+        cout << "Stored value: " << item << endl;
+    }
+};
+int main() {
+    Box<int> b1(100);
+    Box<double> b2(49.99);
+    Box<string> b3("C++ Templates");
+
+    b1.display();
+    b2.display();
+    b3.display();
+    return 0;
+}

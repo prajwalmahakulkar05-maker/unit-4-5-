@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+template <typename T>
+T maximum(T a, T b) {
+    return (a > b) ? a : b;
+}
+template <typename T>
+class Box {
+    T value;
+public:
+    Box(T v) : value(v) {}
+    void show() { cout << "Value: " << value << endl; }
+};
+int main() {
+    cout << "Max: " << maximum(15, 28) << endl;
+    Box<double> b(99.5);
+    b.show();
+    return 0;
+}
